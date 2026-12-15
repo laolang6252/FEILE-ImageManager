@@ -2,6 +2,10 @@
 
 [中文](#中文) · [English](#english)
 
+![FEILE 图片管理器主界面 / FEILE Image Manager main window](docs/screenshot-main.jpg)
+
+<p align="center"><img src="docs/workspaces-abc.png" width="420" alt="A、B、C 三个独立工作台 / Three independent A/B/C workspaces"></p>
+
 ## 中文
 
 FEILE 图片管理器是一款面向电商素材的轻量图片浏览器，提供 **Windows 和 macOS 版本**。产品原图、详情页素材、设计稿可以分配到 **A、B、C 三个独立工作台**，按需单独打开或同时浏览。同一套工具就能处理多个素材目录，无需再下载安装多个图片浏览器。
